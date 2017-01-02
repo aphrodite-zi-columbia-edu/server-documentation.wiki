@@ -1,5 +1,5 @@
 Folders
 * Overview
-* * Storage B
-* * Storage C
-* * Storage D
+  * Storage B
+  * Storage C
+  * Storage D
